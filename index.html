@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountryExplorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+    <header class="bg-green-100 flex flex-col px-[8rem] py-6">
+
+        <div>
+            <h1 class="text-3xl font-bold uppercase my-3">Explore the Countery <br>around the World</h1>
+            <p class="font-semibold">Discover countries,their rigions , capital and more</p>
+            <p class="font-semibold">Learn about every place on our beautiful planet.</p>
+        </div>
+
+        <div class="flex  gap-4 my-6">
+            <input type="text" name="searchbar" id="searchbar" placeholder="Search countries"
+                class="bg-white w-full border-1 border-mist-200 rounded-[5px] px-5 py-3 focus:">
+            <button class="search_btn bg-green-300 px-5 font-semibold rounded-[10px] cursor-pointer" id="searchBtn">Search</button>
+        </div>
+    </header>
+
+    <!-- main section -->
+    <main>
+        <div class="" id="country-detail">
+           
+        </div>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
